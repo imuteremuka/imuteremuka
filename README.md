@@ -1,4 +1,4 @@
-## Hi there, I'm I.D. Muteremuka 👋
+## Hi there, I'm I.D. Muteremuka :)
 
 ### Cloud & DevOps Engineer | Multi-Cloud | Kubernetes | Infrastructure as Code | AI/ML | Technology Strategy
 
