@@ -191,9 +191,9 @@ I'm interested in conversations around:
 - Technology Strategy
 - Digital Transformation
 
-📧 **Email:** imuteremuka@gmail.com
+📧 **Email:** imuteremuka@yahoo.com
 
-💼 **LinkedIn:** [Connect with me on LinkedIn](YOUR_LINKEDIN_URL)
+💼 **LinkedIn:** [Connect with me on LinkedIn](https://www.linkedin.com/in/ishmael-muteremuka-772906b/)
 
 🐙 **GitHub:** [github.com/imuteremuka](https://github.com/imuteremuka)
 
